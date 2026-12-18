@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-13T17:05+09:00",
+ "updatedAt": "2026-12-19T03:21+09:00",
  "season": 2026,
  "games": [
   {
@@ -1720,6 +1720,1221 @@
    "series": "정규시즌",
    "awayScore": 9,
    "homeScore": 8
+  },
+  {
+   "date": "2027-03-20",
+   "time": "14:00",
+   "away": "한화",
+   "home": "LG",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-03-21",
+   "time": "14:00",
+   "away": "한화",
+   "home": "LG",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-03-23",
+   "time": "18:30",
+   "away": "한화",
+   "home": "KT",
+   "stadium": "수원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-03-24",
+   "time": "18:30",
+   "away": "한화",
+   "home": "KT",
+   "stadium": "수원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-03-25",
+   "time": "18:30",
+   "away": "한화",
+   "home": "KT",
+   "stadium": "수원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-03-26",
+   "time": "18:30",
+   "away": "SSG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-03-27",
+   "time": "17:00",
+   "away": "SSG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-03-28",
+   "time": "14:00",
+   "away": "SSG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-03-30",
+   "time": "18:30",
+   "away": "한화",
+   "home": "롯데",
+   "stadium": "사직",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-03-31",
+   "time": "18:30",
+   "away": "한화",
+   "home": "롯데",
+   "stadium": "사직",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "18:30",
+   "away": "한화",
+   "home": "롯데",
+   "stadium": "사직",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "18:30",
+   "away": "한화",
+   "home": "삼성",
+   "stadium": "대구",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "17:00",
+   "away": "한화",
+   "home": "삼성",
+   "stadium": "대구",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "14:00",
+   "away": "한화",
+   "home": "삼성",
+   "stadium": "대구",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "18:30",
+   "away": "두산",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "18:30",
+   "away": "두산",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "18:30",
+   "away": "두산",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "18:30",
+   "away": "한화",
+   "home": "키움",
+   "stadium": "고척",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-10",
+   "time": "17:00",
+   "away": "한화",
+   "home": "키움",
+   "stadium": "고척",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-11",
+   "time": "14:00",
+   "away": "한화",
+   "home": "키움",
+   "stadium": "고척",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "18:30",
+   "away": "NC",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "18:30",
+   "away": "NC",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "18:30",
+   "away": "NC",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "18:30",
+   "away": "한화",
+   "home": "KIA",
+   "stadium": "광주",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-17",
+   "time": "17:00",
+   "away": "한화",
+   "home": "KIA",
+   "stadium": "광주",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-18",
+   "time": "14:00",
+   "away": "한화",
+   "home": "KIA",
+   "stadium": "광주",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "18:30",
+   "away": "키움",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "18:30",
+   "away": "키움",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "18:30",
+   "away": "키움",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "18:30",
+   "away": "삼성",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "17:00",
+   "away": "삼성",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-25",
+   "time": "14:00",
+   "away": "삼성",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-27",
+   "time": "18:30",
+   "away": "한화",
+   "home": "두산",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-28",
+   "time": "18:30",
+   "away": "한화",
+   "home": "두산",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-29",
+   "time": "18:30",
+   "away": "한화",
+   "home": "두산",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-04-30",
+   "time": "18:30",
+   "away": "KIA",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-01",
+   "time": "14:00",
+   "away": "KIA",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-02",
+   "time": "14:00",
+   "away": "KIA",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-04",
+   "time": "18:30",
+   "away": "KT",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-05",
+   "time": "14:00",
+   "away": "KT",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-06",
+   "time": "18:30",
+   "away": "KT",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-07",
+   "time": "18:30",
+   "away": "한화",
+   "home": "SSG",
+   "stadium": "문학",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-08",
+   "time": "17:00",
+   "away": "한화",
+   "home": "SSG",
+   "stadium": "문학",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-09",
+   "time": "14:00",
+   "away": "한화",
+   "home": "SSG",
+   "stadium": "문학",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-11",
+   "time": "18:30",
+   "away": "롯데",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-12",
+   "time": "18:30",
+   "away": "롯데",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-13",
+   "time": "14:00",
+   "away": "롯데",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-14",
+   "time": "18:30",
+   "away": "LG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-15",
+   "time": "17:00",
+   "away": "LG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-16",
+   "time": "14:00",
+   "away": "LG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-18",
+   "time": "18:30",
+   "away": "한화",
+   "home": "NC",
+   "stadium": "창원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-19",
+   "time": "18:30",
+   "away": "한화",
+   "home": "NC",
+   "stadium": "창원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-20",
+   "time": "18:30",
+   "away": "한화",
+   "home": "NC",
+   "stadium": "창원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-21",
+   "time": "18:30",
+   "away": "키움",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-22",
+   "time": "17:00",
+   "away": "키움",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-23",
+   "time": "14:00",
+   "away": "키움",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-25",
+   "time": "18:30",
+   "away": "롯데",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-26",
+   "time": "18:30",
+   "away": "롯데",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-27",
+   "time": "18:30",
+   "away": "롯데",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-28",
+   "time": "18:30",
+   "away": "한화",
+   "home": "두산",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-29",
+   "time": "17:00",
+   "away": "한화",
+   "home": "두산",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-05-30",
+   "time": "14:00",
+   "away": "한화",
+   "home": "두산",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-01",
+   "time": "18:30",
+   "away": "한화",
+   "home": "키움",
+   "stadium": "고척",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-02",
+   "time": "18:30",
+   "away": "한화",
+   "home": "키움",
+   "stadium": "고척",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-03",
+   "time": "18:30",
+   "away": "한화",
+   "home": "키움",
+   "stadium": "고척",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-04",
+   "time": "18:30",
+   "away": "KT",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-05",
+   "time": "18:00",
+   "away": "KT",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-06",
+   "time": "18:00",
+   "away": "KT",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-08",
+   "time": "18:30",
+   "away": "한화",
+   "home": "KIA",
+   "stadium": "광주",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-09",
+   "time": "18:30",
+   "away": "한화",
+   "home": "KIA",
+   "stadium": "광주",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-10",
+   "time": "18:30",
+   "away": "한화",
+   "home": "KIA",
+   "stadium": "광주",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-11",
+   "time": "18:30",
+   "away": "삼성",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-12",
+   "time": "18:00",
+   "away": "삼성",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-13",
+   "time": "18:00",
+   "away": "삼성",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-15",
+   "time": "18:30",
+   "away": "한화",
+   "home": "롯데",
+   "stadium": "사직",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-16",
+   "time": "18:30",
+   "away": "한화",
+   "home": "롯데",
+   "stadium": "사직",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-17",
+   "time": "18:30",
+   "away": "한화",
+   "home": "롯데",
+   "stadium": "사직",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-18",
+   "time": "18:30",
+   "away": "LG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-19",
+   "time": "18:00",
+   "away": "LG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-20",
+   "time": "18:00",
+   "away": "LG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-22",
+   "time": "18:30",
+   "away": "한화",
+   "home": "SSG",
+   "stadium": "문학",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-23",
+   "time": "18:30",
+   "away": "한화",
+   "home": "SSG",
+   "stadium": "문학",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-24",
+   "time": "18:30",
+   "away": "한화",
+   "home": "SSG",
+   "stadium": "문학",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-25",
+   "time": "18:30",
+   "away": "한화",
+   "home": "NC",
+   "stadium": "창원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-26",
+   "time": "18:00",
+   "away": "한화",
+   "home": "NC",
+   "stadium": "창원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-27",
+   "time": "18:00",
+   "away": "한화",
+   "home": "NC",
+   "stadium": "창원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-29",
+   "time": "18:30",
+   "away": "KIA",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-06-30",
+   "time": "18:30",
+   "away": "KIA",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-01",
+   "time": "18:30",
+   "away": "KIA",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-08",
+   "time": "18:30",
+   "away": "한화",
+   "home": "LG",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-09",
+   "time": "18:30",
+   "away": "한화",
+   "home": "LG",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-10",
+   "time": "18:00",
+   "away": "한화",
+   "home": "LG",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-11",
+   "time": "18:00",
+   "away": "한화",
+   "home": "LG",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-13",
+   "time": "18:30",
+   "away": "한화",
+   "home": "삼성",
+   "stadium": "대구",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-14",
+   "time": "18:30",
+   "away": "한화",
+   "home": "삼성",
+   "stadium": "대구",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-15",
+   "time": "18:30",
+   "away": "한화",
+   "home": "삼성",
+   "stadium": "대구",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-16",
+   "time": "18:30",
+   "away": "SSG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-17",
+   "time": "18:00",
+   "away": "SSG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-18",
+   "time": "18:00",
+   "away": "SSG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-20",
+   "time": "18:30",
+   "away": "NC",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-21",
+   "time": "18:30",
+   "away": "NC",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-22",
+   "time": "18:30",
+   "away": "NC",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-23",
+   "time": "18:30",
+   "away": "한화",
+   "home": "KT",
+   "stadium": "수원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-24",
+   "time": "18:00",
+   "away": "한화",
+   "home": "KT",
+   "stadium": "수원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-25",
+   "time": "18:00",
+   "away": "한화",
+   "home": "KT",
+   "stadium": "수원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-27",
+   "time": "18:30",
+   "away": "두산",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-28",
+   "time": "18:30",
+   "away": "두산",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-29",
+   "time": "18:30",
+   "away": "두산",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-30",
+   "time": "18:30",
+   "away": "한화",
+   "home": "키움",
+   "stadium": "고척",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-07-31",
+   "time": "18:00",
+   "away": "한화",
+   "home": "키움",
+   "stadium": "고척",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-01",
+   "time": "14:00",
+   "away": "한화",
+   "home": "키움",
+   "stadium": "고척",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-03",
+   "time": "18:30",
+   "away": "롯데",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-04",
+   "time": "18:30",
+   "away": "롯데",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-05",
+   "time": "18:30",
+   "away": "롯데",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-06",
+   "time": "18:30",
+   "away": "한화",
+   "home": "LG",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-07",
+   "time": "18:00",
+   "away": "한화",
+   "home": "LG",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-08",
+   "time": "18:00",
+   "away": "한화",
+   "home": "LG",
+   "stadium": "잠실",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-10",
+   "time": "18:30",
+   "away": "SSG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-11",
+   "time": "18:30",
+   "away": "SSG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-12",
+   "time": "18:30",
+   "away": "SSG",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-13",
+   "time": "18:30",
+   "away": "삼성",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-14",
+   "time": "18:00",
+   "away": "삼성",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-15",
+   "time": "18:00",
+   "away": "삼성",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-17",
+   "time": "18:30",
+   "away": "한화",
+   "home": "NC",
+   "stadium": "창원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-18",
+   "time": "18:30",
+   "away": "한화",
+   "home": "NC",
+   "stadium": "창원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-19",
+   "time": "18:30",
+   "away": "한화",
+   "home": "NC",
+   "stadium": "창원",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-20",
+   "time": "18:30",
+   "away": "한화",
+   "home": "KIA",
+   "stadium": "광주",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-21",
+   "time": "18:00",
+   "away": "한화",
+   "home": "KIA",
+   "stadium": "광주",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-22",
+   "time": "18:00",
+   "away": "한화",
+   "home": "KIA",
+   "stadium": "광주",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-24",
+   "time": "18:30",
+   "away": "두산",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-25",
+   "time": "18:30",
+   "away": "두산",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-26",
+   "time": "18:30",
+   "away": "두산",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-27",
+   "time": "18:30",
+   "away": "KT",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-28",
+   "time": "18:00",
+   "away": "KT",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
+  },
+  {
+   "date": "2027-08-29",
+   "time": "18:00",
+   "away": "KT",
+   "home": "한화",
+   "stadium": "대전",
+   "note": "",
+   "series": "정규시즌"
   }
  ],
  "postseason": [
